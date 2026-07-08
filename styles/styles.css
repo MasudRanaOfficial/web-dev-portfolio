@@ -6,6 +6,11 @@
 
 /* Common Style */
 
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
 .common-btn {
   background-color: #FD6E0A;
   color: white;
@@ -19,8 +24,6 @@
 nav {
   display: flex;
   justify-content: space-between;
-  max-width: 1200px;
-  margin: auto;
   padding: 12px 0;
 }
 
@@ -47,4 +50,10 @@ nav ul {
 
 nav ul li a {
   text-decoration: none;
+}
+
+.hero-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
