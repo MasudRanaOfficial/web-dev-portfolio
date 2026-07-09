@@ -94,3 +94,21 @@ nav ul li a {
 .hero-left-button-parent {
   margin-top: 12px;
 }
+
+.about-parent {
+  background-color: #FFF8F3;
+  margin: 70px auto;
+  border-radius: 10px;
+  padding: 80px;
+  text-align: center;
+}
+
+.about-parent p {
+  margin: 20px 0;
+}
+
+.about-box-parent {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
